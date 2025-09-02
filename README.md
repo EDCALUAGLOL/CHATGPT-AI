@@ -1,4 +1,4 @@
--- Example: Universal Keyless AI for educational purposes
+-- Keyless AI Chatbot Script (Educational)
 -- Works in any Roblox game via loadstring
 
 -- Services
